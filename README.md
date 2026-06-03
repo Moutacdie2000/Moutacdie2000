@@ -1,4 +1,6 @@
-### Jordan — ingénieur logiciel · DevOps · cloud AWS
+### Noumabeu Moutacdie Jordan
+
+**Ingénieur logiciel · DevOps · cloud AWS**
 
 Je construis et j'automatise de l'infrastructure sur **AWS** (certifié **Solutions Architect Associate**) — Terraform/CDK, Kubernetes, CI/CD, observabilité — et je suis aussi à l'aise côté code, du back-end au full-stack. Quelques projets perso un peu plus créatifs traînent aussi par ici.
 
@@ -30,4 +32,4 @@ Je construis et j'automatise de l'infrastructure sur **AWS** (certifié **Soluti
 
 #### Me contacter
 
-✉️ jordan00smit@gmail.com&nbsp;&nbsp;·&nbsp;&nbsp;💼 LinkedIn — _à compléter_
+✉️ smit00noumabeu2004@gmail.com&nbsp;&nbsp;·&nbsp;&nbsp;💼 LinkedIn — _à compléter_
