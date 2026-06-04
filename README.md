@@ -4,7 +4,7 @@
 
 Je construis et j'automatise de l'infrastructure sur **AWS** (certifié **Solutions Architect Associate**) : Terraform/CDK, Kubernetes, CI/CD, observabilité. Je suis tout aussi à l'aise côté code, du back-end au full-stack. Quelques projets perso un peu plus créatifs traînent aussi par ici.
 
-`AWS` · `Terraform` · `Kubernetes` · `Docker` · `GitHub Actions` · `.NET` · `Python / Django` · `TypeScript · Node · Next.js` · `PostgreSQL`
+`AWS` · `Terraform` · `Kubernetes` · `Docker` · `GitHub Actions` · `.NET` · `Python / Django / odoo` · `TypeScript · Node · Next.js` · `PostgreSQL`
 
 ---
 
