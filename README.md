@@ -48,9 +48,16 @@
 ### 📊 GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Moutacdie2000&show_icons=true&hide_border=true&count_private=true&title_color=11a0ad&icon_color=11a0ad&text_color=8aa2b2&bg_color=0f2a43" alt="stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Moutacdie2000&layout=compact&hide_border=true&langs_count=10&title_color=11a0ad&text_color=8aa2b2&bg_color=0f2a43" alt="top langs"/>
+  <img width="49%" src="assets/stats.svg" alt="GitHub 2026 : 10 606 contributions, 24 dépôts privés RoisBet, 3 487 commits"/>
+  <img width="49%" src="assets/langages.svg" alt="Langages les plus utilisés : TypeScript, JavaScript, Python"/>
 </p>
+
+<p align="center">
+  <a href="https://github.com/Moutacdie2000/reconstruire-roisbet#preuves"><img width="49%" src="https://github.com/Moutacdie2000/reconstruire-roisbet/raw/main/media/github/pages/back-office.webp" alt="Page Contributeurs GitHub du back-office RoisBet : 1 219 commits, n°1"/></a>
+  <a href="https://github.com/Moutacdie2000/reconstruire-roisbet#preuves"><img width="49%" src="https://github.com/Moutacdie2000/reconstruire-roisbet/raw/main/media/github/pages/portefeuille.webp" alt="Page Contributeurs GitHub du portefeuille RoisBet : n°1"/></a>
+</p>
+
+<p align="center"><b>Les pages Contributeurs des 24 dépôts privés RoisBet :</b> <a href="https://github.com/Moutacdie2000/reconstruire-roisbet#preuves">reconstruire-roisbet</a></p>
 
 ---
 
